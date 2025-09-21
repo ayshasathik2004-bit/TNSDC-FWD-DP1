@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Aysha Bee Bee | Portfolio</title>
+
+  <style>
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      margin: 0;
+
+      background: #f9f9f9;
+
+      color: #333;
+
+    }
+
+    header {
+
+      background: #6a1b9a;
+
+      color: white;
+
+      padding: 50px 20px;
+
+      text-align: center;
+
+    }
+
+    header h1 {
+
+      font-size: 2.5rem;
+
+    }
+
+    header p {
+
+      font-size: 1.2rem;
+
+      margin-top: 10px;
+
+    }
+
+    nav {
+
+      margin-top: 15px;
+
+    }
+
+    nav a {
+
+      color: white;
+
+      margin: 0 15px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    nav a:hover {
+
+      text-decoration: underline;
+
+    }
+
+    section {
+
+      padding: 50px 20px;
+
+      max-width: 1000px;
+
+      margin: auto;
+
+    }
+
+    h2 {
+
+      color: #6a1b9a;
+
+      margin-bottom: 15px;
+
+    }
+
+    .projects-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+      gap: 20px;
+
+    }
+
+    .card {
+
+      background: #fff;
+
+      padding: 20px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    }
+
+    footer {
+
+      background: #6a1b9a;
+
+      color: white;
+
+      text-align: center;
+
+      padding: 15px;
+
+      margin-top: 20px;
+
+    }
+
+    /* Typing Effect */
+
+    .typing {
+
+      font-weight: bold;
+
+      border-right: 2px solid white;
+
+      display: inline-block;
+
+      white-space: nowrap;
+
+      overflow: hidden;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1><span class="typing" id="typing"></span></h1>
+
+    <p>Student | Web Developer | Learner</p>
+
+    <nav>
+
+      <a href="#about">About</a>
+
+      <a href="#skills">Skills</a>
+
+      <a href="#projects">Projects</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>Hello! My name is <b>Aysha Bee Bee</b>. I am a student passionate about learning technology, web development, and problem-solving. This portfolio showcases my academic projects and skills.</p>
+
+  </section>
+
+  <section id="skills">
+
+    <h2>My Skills</h2>
+
+    <ul>
+
+      <li>HTML, CSS, JavaScript</li>
+
+      <li>Python Programming</li>
+
+      <li>Database Management (MySQL)</li>
+
+      <li>Problem Solving & Teamwork</li>
+
+    </ul>
+
+  </section>
+
+  <section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+      <div class="card">
+
+        <h3>Project 1</h3>
+
+        <p>Title of your project with a short description.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Project 2</h3>
+
+        <p>Title of your project with a short description.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Project 3</h3>
+
+        <p>Title of your project with a short description.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>Email: aysha@example.com</p>
+
+    <p>LinkedIn: linkedin.com/in/aysha</p>
+
+    <p>GitHub: github.com/aysha</p>
+
+  </section>
+
+  <footer>
+
+    <p>&copy; 2025 Aysha Bee Bee | Student Portfolio</p>
+
+  </footer>
+
+  <script>
+
+    // Typing Effect Script
+
+    const text = "Aysha Bee Bee";
+
+    let i = 0;
+
+    function typingEffect() {
+
+      if (i < text.length) {
+
+        document.getElementById("typing").innerHTML += text.charAt(i);
+
+        i++;
+
+        setTimeout(typingEffect, 150);
+
+      }
+
+    }
+
+    typingEffect();
+
+  </script>
+
+</body>
+
+</html>
